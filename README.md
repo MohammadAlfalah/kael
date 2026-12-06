@@ -1,8 +1,8 @@
 # KAEL — a local-first voice assistant I actually talk to
 
-A JARVIS-style, always-on AI hub that runs on a free local model by default. Hold a key, talk, let go — it thinks and answers out loud.
+An always-on voice assistant with push-to-talk, spoken replies, and local processing by default. Hold a key, talk, and release to hear a reply.
 
-I wanted a "second brain" I could just *speak* to, without piping my screen and my life through someone else's API. So KAEL runs on a free local model via [Ollama](https://ollama.com) out of the box — no key, no tokens, nothing leaves the machine — and I can flip it to Claude with one click when I want sharper answers. It's a normal conversational assistant first: it answers what I ask, remembers what matters, and speaks back. This is my ongoing personal project, and I keep adding to it.
+I wanted a "second brain" I could just *speak* to, without piping my screen and my life through someone else's API. So KAEL runs on a free local model via [Ollama](https://ollama.com) out of the box, with no API key required for the local model. An optional cloud provider can be enabled in Settings. It's a normal conversational assistant first: it answers what I ask, remembers what matters, and speaks back. This is my ongoing personal project, and I keep adding to it.
 
 The whole front end is one `public/index.html` — plain HTML/CSS/vanilla JS, no framework, no build step. The back end is a single `server.js` (Node + Express). I kept it deliberately small so I'd actually understand every line of it.
 
